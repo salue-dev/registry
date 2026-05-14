@@ -1,0 +1,240 @@
+{
+  "@context": {
+    "@version": 1.1,
+    "@protected": true,
+
+    "salue": "https://ns.salue.id/v1#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "schema": "https://schema.org/",
+    "sec": "https://w3id.org/security#",
+
+    "name": "schema:name",
+
+    "SalueIdentityCredential": "salue:SalueIdentityCredential",
+    "SalueIdentity": "salue:SalueIdentity",
+    "SkillClaim": "salue:SkillClaim",
+    "EmploymentClaim": "salue:EmploymentClaim",
+    "SoftSkillClaim": "salue:SoftSkillClaim",
+    "EducationClaim": "salue:EducationClaim",
+    "CertificationClaim": "salue:CertificationClaim",
+    "CharterHolderMark": "salue:CharterHolderMark",
+    "GitHubCommitAggregateEvidence": "salue:GitHubCommitAggregateEvidence",
+    "EmploymentRoleContextEvidence": "salue:EmploymentRoleContextEvidence",
+    "VerifiableCertificateEvidence": "salue:VerifiableCertificateEvidence",
+    "PortfolioArtifactEvidence": "salue:PortfolioArtifactEvidence",
+    "RecommendationEvidence": "salue:RecommendationEvidence",
+    "PeerAttestationEvidence": "salue:PeerAttestationEvidence",
+    "ManagerAttestationEvidence": "salue:ManagerAttestationEvidence",
+
+    "salue:mrz": {
+      "@id": "salue:mrz",
+      "@type": "xsd:string"
+    },
+    "salue:priorVersionHash": {
+      "@id": "salue:priorVersionHash",
+      "@type": "xsd:string"
+    },
+    "salue:supersededBy": {
+      "@id": "salue:supersededBy",
+      "@type": "@id"
+    },
+
+    "salue:displayName": {
+      "@id": "salue:displayName",
+      "@type": "xsd:string"
+    },
+    "salue:legalName": {
+      "@id": "salue:legalName",
+      "@type": "xsd:string"
+    },
+    "salue:identityVerificationLevel": {
+      "@id": "salue:identityVerificationLevel",
+      "@type": "xsd:string"
+    },
+    "salue:didCreatedAt": {
+      "@id": "salue:didCreatedAt",
+      "@type": "xsd:dateTime"
+    },
+
+    "salue:charterHolder": {
+      "@id": "salue:charterHolder",
+      "@type": "@id"
+    },
+    "salue:serial": {
+      "@id": "salue:serial",
+      "@type": "xsd:integer"
+    },
+    "salue:serialRoman": {
+      "@id": "salue:serialRoman",
+      "@type": "xsd:string"
+    },
+    "salue:cohort": {
+      "@id": "salue:cohort",
+      "@type": "xsd:string"
+    },
+    "salue:enrolledAt": {
+      "@id": "salue:enrolledAt",
+      "@type": "xsd:dateTime"
+    },
+
+    "salue:claims": {
+      "@id": "salue:claims",
+      "@type": "@id",
+      "@container": "@set"
+    },
+    "salue:claimCategory": {
+      "@id": "salue:claimCategory",
+      "@type": "xsd:string"
+    },
+    "salue:skill": {
+      "@id": "salue:skill",
+      "@type": "@id"
+    },
+    "salue:slug": {
+      "@id": "salue:slug",
+      "@type": "xsd:string"
+    },
+    "salue:proficiencyLevel": {
+      "@id": "salue:proficiencyLevel",
+      "@type": "xsd:string"
+    },
+    "salue:trustLabel": {
+      "@id": "salue:trustLabel",
+      "@type": "xsd:string"
+    },
+    "salue:provenance": {
+      "@id": "salue:provenance",
+      "@type": "xsd:string",
+      "@container": "@set"
+    },
+    "salue:supportingEvidence": {
+      "@id": "salue:supportingEvidence",
+      "@type": "@id",
+      "@container": "@set"
+    },
+    "salue:userNarrative": {
+      "@id": "salue:userNarrative",
+      "@type": "xsd:string"
+    },
+    "salue:behavioralAnchor": {
+      "@id": "salue:behavioralAnchor",
+      "@type": "xsd:string"
+    },
+
+    "salue:employer": {
+      "@id": "salue:employer",
+      "@type": "@id"
+    },
+    "salue:employerName": {
+      "@id": "salue:employerName",
+      "@type": "xsd:string"
+    },
+    "salue:logoUrl": {
+      "@id": "salue:logoUrl",
+      "@type": "xsd:anyURI"
+    },
+    "salue:displayConsent": {
+      "@id": "salue:displayConsent",
+      "@type": "xsd:string"
+    },
+    "salue:roleTitle": {
+      "@id": "salue:roleTitle",
+      "@type": "xsd:string"
+    },
+    "salue:period": {
+      "@id": "salue:period",
+      "@type": "@id"
+    },
+    "salue:startedOn": {
+      "@id": "salue:startedOn",
+      "@type": "xsd:date"
+    },
+    "salue:endedOn": {
+      "@id": "salue:endedOn",
+      "@type": "xsd:date"
+    },
+
+    "salue:claimCounts": {
+      "@id": "salue:claimCounts",
+      "@type": "@id"
+    },
+    "salue:hardSkillCount": {
+      "@id": "salue:hardSkillCount",
+      "@type": "xsd:integer"
+    },
+    "salue:softSkillCount": {
+      "@id": "salue:softSkillCount",
+      "@type": "xsd:integer"
+    },
+    "salue:softSkillCap": {
+      "@id": "salue:softSkillCap",
+      "@type": "xsd:integer"
+    },
+    "salue:employmentCount": {
+      "@id": "salue:employmentCount",
+      "@type": "xsd:integer"
+    },
+    "salue:certificationCount": {
+      "@id": "salue:certificationCount",
+      "@type": "xsd:integer"
+    },
+
+    "salue:source": {
+      "@id": "salue:source",
+      "@type": "xsd:string"
+    },
+    "salue:externalIdentifierHash": {
+      "@id": "salue:externalIdentifierHash",
+      "@type": "xsd:string"
+    },
+    "salue:metadata": {
+      "@id": "salue:metadata",
+      "@type": "@id"
+    },
+    "salue:contributionWeight": {
+      "@id": "salue:contributionWeight",
+      "@type": "xsd:integer"
+    },
+    "salue:extractedAt": {
+      "@id": "salue:extractedAt",
+      "@type": "xsd:dateTime"
+    },
+    "salue:repositoryCount": {
+      "@id": "salue:repositoryCount",
+      "@type": "xsd:integer"
+    },
+    "salue:commitCount": {
+      "@id": "salue:commitCount",
+      "@type": "xsd:integer"
+    },
+    "salue:timespanStart": {
+      "@id": "salue:timespanStart",
+      "@type": "xsd:date"
+    },
+    "salue:timespanEnd": {
+      "@id": "salue:timespanEnd",
+      "@type": "xsd:date"
+    },
+    "salue:languages": {
+      "@id": "salue:languages",
+      "@type": "xsd:string",
+      "@container": "@set"
+    },
+    "salue:productionGradeRepoCount": {
+      "@id": "salue:productionGradeRepoCount",
+      "@type": "xsd:integer"
+    },
+    "salue:credentialName": {
+      "@id": "salue:credentialName",
+      "@type": "xsd:string"
+    },
+    "salue:credentialIssuedAt": {
+      "@id": "salue:credentialIssuedAt",
+      "@type": "xsd:date"
+    },
+    "salue:issuerVerifiedAt": {
+      "@id": "salue:issuerVerifiedAt",
+      "@type": "xsd:dateTime"
+    }
+  }
+}

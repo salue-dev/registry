@@ -1,0 +1,21 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/did/v1",
+    "https://w3id.org/security/multikey/v1"
+  ],
+  "id": "did:web:salue.id",
+  "verificationMethod": [
+    {
+      "id": "did:web:salue.id#key-2026-01",
+      "type": "Multikey",
+      "controller": "did:web:salue.id",
+      "publicKeyMultibase": "z6MkrynkMA6PnGdBzucJdyHRAzL4FGatfHUJHqNj5UQDMdvS"
+    }
+  ],
+  "assertionMethod": [
+    "did:web:salue.id#key-2026-01"
+  ],
+  "authentication": [
+    "did:web:salue.id#key-2026-01"
+  ]
+}
